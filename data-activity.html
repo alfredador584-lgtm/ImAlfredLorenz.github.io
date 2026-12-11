@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data to Information | Alfred Lorenz C. Ador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">← Back to Portfolio</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="milestones.html">Previous project</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="project-page">
+      <h1>Data to Information: Analyze, Visualize, and Decide</h1>
+      <p class="tagline">Project 2 · Introduction to Computing</p>
+      <p>In this activity, I processed the quiz scores of 10 students, showed them in a table and a bar chart, and answered guide questions to decide which students need help.</p>
+      <p><a href="data-activity.pdf">Open the original activity (PDF)</a></p>
+    </section>
+
+    <!-- DATA TABLE -->
+    <section>
+      <h2>The Data</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Student</th><th>Quiz Score</th><th>Remarks (vs. Class Avg)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Student 1</td><td>85</td><td>At / Above Average</td></tr>
+            <tr><td>Student 2</td><td>90</td><td>At / Above Average</td></tr>
+            <tr class="low"><td>Student 3</td><td>75</td><td>Needs Support</td></tr>
+            <tr><td>Student 4</td><td>80</td><td>At / Above Average</td></tr>
+            <tr><td>Student 5</td><td>95</td><td>At / Above Average</td></tr>
+            <tr class="low"><td>Student 6</td><td>70</td><td>Needs Support</td></tr>
+            <tr><td>Student 7</td><td>88</td><td>At / Above Average</td></tr>
+            <tr class="low"><td>Student 8</td><td>65</td><td>Needs Support</td></tr>
+            <tr><td>Student 9</td><td>92</td><td>At / Above Average</td></tr>
+            <tr class="low"><td>Student 10</td><td>60</td><td>Needs Support</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td>Total Score</td><td colspan="2">800</td></tr>
+            <tr><td>Class Average</td><td colspan="2">80.0 (Passing Benchmark: 80)</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- BAR CHART (made with HTML and CSS) -->
+    <section>
+      <h2>Bar Chart</h2>
+      <div class="card">
+        <div class="chart">
+          <div class="bar-row"><span>Student 1</span><div class="bar"><span style="width:85%"></span></div><b>85</b></div>
+          <div class="bar-row"><span>Student 2</span><div class="bar"><span style="width:90%"></span></div><b>90</b></div>
+          <div class="bar-row"><span>Student 3</span><div class="bar"><span class="low" style="width:75%"></span></div><b>75</b></div>
+          <div class="bar-row"><span>Student 4</span><div class="bar"><span style="width:80%"></span></div><b>80</b></div>
+          <div class="bar-row"><span>Student 5</span><div class="bar"><span style="width:95%"></span></div><b>95</b></div>
+          <div class="bar-row"><span>Student 6</span><div class="bar"><span class="low" style="width:70%"></span></div><b>70</b></div>
+          <div class="bar-row"><span>Student 7</span><div class="bar"><span style="width:88%"></span></div><b>88</b></div>
+          <div class="bar-row"><span>Student 8</span><div class="bar"><span class="low" style="width:65%"></span></div><b>65</b></div>
+          <div class="bar-row"><span>Student 9</span><div class="bar"><span style="width:92%"></span></div><b>92</b></div>
+          <div class="bar-row"><span>Student 10</span><div class="bar"><span class="low" style="width:60%"></span></div><b>60</b></div>
+        </div>
+        <p class="legend">The white line marks the class average (80). Indigo bars are at or above average; orange bars need support.</p>
+      </div>
+    </section>
+
+    <!-- PART I: ANALYSIS -->
+    <section>
+      <h2>Analysis</h2>
+
+      <div class="card">
+        <h3>1. What are the raw data presented in the scenario?</h3>
+        <p>The presented data are the student numbers (Student 1 to Student 10) and their individual quiz scores (85, 90, 75, 80, 95, 70, 88, 65, 92, and 60).</p>
+      </div>
+
+      <div class="card">
+        <h3>2. Calculate the average quiz score of the 10 students.</h3>
+        <p>85 + 90 + 75 + 80 + 95 + 70 + 88 + 65 + 92 + 60 = 800<br>
+           800 ÷ 10 = 80<br>
+           <strong>Class Average = 80</strong></p>
+      </div>
+
+      <div class="card">
+        <h3>3. What meaningful information can you obtain about the students’ performance?</h3>
+        <p>Their overall performance is good, with a class average of 80. Most students (6 out of 10) scored at or above the average, while 4 students scored below 80.</p>
+      </div>
+
+      <div class="card">
+        <h3>4. Which students may need additional academic support?</h3>
+        <p>Based on the class average of 80, Students 3 (75), 6 (70), 8 (65), and 10 (60) need additional academic support because all four of their quiz scores fell below the class average of 80.</p>
+      </div>
+
+      <div class="card">
+        <h3>5. Why is accurate data important when making decisions?</h3>
+        <p>Accurate data is important to get accurate results in the information. It makes sure that teachers and decision-makers identify the right students who truly need help and make fair, effective decisions.</p>
+      </div>
+    </section>
+
+    <!-- PART III: INTERPRETATION -->
+    <section>
+      <h2>Interpretation</h2>
+      <div class="card">
+        <p>The bar chart clearly shows the variation in quiz performance among the 10 students. The majority achieved strong scores at or above the class average of 80, with Student 5 highest at 95 and Student 9 at 92. A noticeable gap exists for four students who scored below average (Students 3, 6, 8, and 10).</p>
+        <p>Based on these results, I recommend that the teacher conduct targeted remedial sessions or provide extra review materials specifically for Students 3, 6, 8, and 10 to help them catch up with the rest of the class.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a class="footer-link" href="index.html#projects">← Back to my portfolio</a></p>
+    <p>© 2026 [ADOR22] · Introduction to Computing</p>
+  </footer>
+
+</body>
+</html>

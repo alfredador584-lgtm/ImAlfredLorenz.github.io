@@ -1,0 +1,293 @@
+/* ---------- COLORS (change these to restyle the whole site) ---------- */
+:root {
+  --bg: #000000;          /* page background */
+  --card: #12121c;        /* cards and skill tags */
+  --text: #f2f2f7;
+  --muted: #b4b4c8;
+  --accent: #a5b4fc;      /* links */
+  --highlight: #6366f1;   /* heading underline */
+  --line: #2a2a3d;
+  --indigo: #3730a3;      /* header and footer */
+  --indigo-text: #c7d2fe; /* text on the indigo bars */
+}
+
+/* ---------- BASIC PAGE STYLE ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* ---------- NAVIGATION BAR (header) ---------- */
+nav {
+  position: sticky;
+  top: 0;
+  background: var(--indigo);
+  z-index: 5;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0.6rem 1rem;
+  max-width: 860px;
+  display: flex;
+  gap: 1.1rem;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--indigo-text);
+  font-weight: 600;
+  padding: 0.2rem 0;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: #ffffff;
+  box-shadow: 0 3px 0 var(--accent);
+}
+
+/* ---------- SECTIONS ---------- */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+section {
+  padding: 2.5rem 0 0.5rem;
+}
+
+section h2 {
+  font-size: 1.7rem;
+  margin: 0 0 1rem;
+  display: inline-block;
+  box-shadow: inset 0 -0.4em 0 var(--highlight);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+}
+
+/* ---------- HOME ---------- */
+#home {
+  padding-top: 3rem;
+}
+
+#home h1 {
+  font-size: clamp(2rem, 8vw, 3.2rem);
+  margin: 0 0 0.4rem;
+}
+
+#home .tagline {
+  font-size: 1.15rem;
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+
+.photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+img.photo {
+  object-fit: cover;
+}
+
+/* ---------- SKILLS ---------- */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.skills li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  color: var(--indigo-text);
+  background: var(--indigo);
+  padding: 1.5rem 1rem 2rem;
+}
+
+/* ---------- PROJECT CARDS ---------- */
+.card ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 0.8rem;
+  border-radius: 6px;
+}
+
+.card .link {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-weight: 600;
+}
+
+/* ---------- PROJECT PAGES ---------- */
+.project-page {
+  padding-top: 3rem;
+}
+
+.project-page h1 {
+  font-size: clamp(1.8rem, 7vw, 2.8rem);
+  margin: 0 0 0.4rem;
+}
+
+.project-page .tagline {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin: 0 0 1rem;
+}
+
+.card .meta {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.card .ref {
+  font-size: 0.95rem;
+}
+
+.card strong {
+  color: var(--text);
+}
+
+.footer-link {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Table */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+th, td {
+  padding: 0.6rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+th {
+  background: var(--indigo);
+  color: #ffffff;
+}
+
+tr.low td {
+  color: #fbbf24;
+}
+
+tfoot td {
+  font-weight: 700;
+}
+
+/* Bar chart */
+.bar-row {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr 2rem;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.4rem 0;
+}
+
+.bar {
+  position: relative;
+  height: 1.1rem;
+  background: var(--line);
+  border-radius: 4px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--highlight);
+  border-radius: 4px;
+}
+
+.bar span.low {
+  background: #f59e0b;
+}
+
+.bar::after {
+  content: "";
+  position: absolute;
+  left: 80%;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: #ffffff;
+}
+
+.legend {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
